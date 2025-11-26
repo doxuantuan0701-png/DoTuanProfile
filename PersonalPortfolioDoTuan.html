@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đỗ Tuấn | Producer & Giáo viên Âm nhạc</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter cho nội dung và Playfair Display cho tiêu đề -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome cho icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0d0d0d; /* Nền tối sang trọng */
+            color: #e5e7eb; /* Chữ sáng */
+        }
+        .hero-title {
+            font-family: 'Playfair Display', serif;
+            letter-spacing: 0.1em;
+        }
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            color: #fff;
+            position: relative;
+            display: inline-block;
+            padding-bottom: 0.5rem;
+            margin-bottom: 2rem;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 50%;
+            height: 3px;
+            background-color: #fca5a5; /* Màu hồng nhạt */
+        }
+        .shadow-custom {
+            box-shadow: 0 10px 30px rgba(252, 165, 165, 0.2);
+            transition: transform 0.3s;
+        }
+        .shadow-custom:hover {
+            transform: translateY(-5px);
+        }
+        
+        /* Hiệu ứng Fade In on Scroll */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .fade-in.appear {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="sticky top-0 z-50 bg-[#0d0d0d] bg-opacity-95 backdrop-blur-sm shadow-lg border-b border-gray-800">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <a href="#hero" class="text-2xl font-bold hero-title text-pink-300">ĐỖ TUẤN</a>
+            <div class="hidden md:flex space-x-6 text-sm">
+                <a href="#about" class="hover:text-pink-300 transition duration-200">Giới Thiệu</a>
+                <a href="#services" class="hover:text-pink-300 transition duration-200">Dịch Vụ</a>
+                <a href="#portfolio" class="hover:text-pink-300 transition duration-200">Dự Án</a>
+                <a href="#contact" class="hover:text-pink-300 transition duration-200">Liên Hệ</a>
+            </div>
+            <button class="md:hidden text-pink-300 text-xl" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-[#0d0d0d] px-4 py-2">
+            <a href="#about" onclick="toggleMenu()" class="block py-2 hover:text-pink-300 transition duration-200">Giới Thiệu</a>
+            <a href="#services" onclick="toggleMenu()" class="block py-2 hover:text-pink-300 transition duration-200">Dịch Vụ</a>
+            <a href="#portfolio" onclick="toggleMenu()" class="block py-2 hover:text-pink-300 transition duration-200">Dự Án</a>
+            <a href="#contact" onclick="toggleMenu()" class="block py-2 hover:text-pink-300 transition duration-200">Liên Hệ</a>
+        </div>
+    </header>
+
+    <!-- 1. Hero Section -->
+    <section id="hero" class="min-h-screen flex items-center justify-center relative overflow-hidden bg-cover bg-center" 
+             style="background-image: url('https://placehold.co/1920x1080/1a1a1a/cccccc?text=Background+for+Do+Tuan');">
+        
+        <!-- Overlay mờ -->
+        <div class="absolute inset-0 bg-black opacity-60"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center relative z-10 py-20">
+            
+            <!-- Ảnh đại diện -->
+            <div class="w-64 h-64 md:w-80 md:h-80 flex-shrink-0 mb-8 md:mb-0 md:mr-16 fade-in" style="animation-delay: 0.1s;">
+                <img src="https://scontent.fhan17-1.fna.fbcdn.net/v/t39.30808-6/556227875_2181980008978281_8194966896624179332_n.jpg?_nc_cat=108&cb2=99be929b-a592a72f&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeHWMrVc5utq3wwaUN4BnAbb3m5AvgJ2mYfebkC-AnaZhy4pkaxvgAEImZRHv3rNKoh-Ck7O31DL9VFuJ5OTlnCS&_nc_ohc=ORqASPe0tOgQ7kNvwGnhSLV&_nc_oc=Adl3fnhtsLum6NmQGwCvUkoz02d0QP0zv4FhP0FoaUiQiYvK-z3MaVj852Nzj7tb74kXRwtX3mEUhpJmvo9SxNAk&_nc_zt=23&_nc_ht=scontent.fhan17-1.fna&_nc_gid=FWKxnFPt81w_JniYoQxAfA&oh=00_Afg1nVIFY5VvPmsfx9ny3LeIlhfba_nyQEb0GFgTqjbBcA&oe=692C699A" onerror="this.onerror=null;this.src='https://placehold.co/320x320/333333/ffffff?text=Do+Tuan+Profile';" alt="Đỗ Tuấn Profile" class="w-full h-full object-cover rounded-full border-4 border-pink-400 shadow-xl">
+            </div>
+
+            <!-- Nội dung giới thiệu -->
+            <div class="text-center md:text-left fade-in" style="animation-delay: 0.3s;">
+                <p class="text-xl md:text-2xl text-pink-300 font-semibold mb-2">Xin chào, tôi là</p>
+                <h1 class="text-6xl md:text-8xl font-black hero-title mb-4 leading-tight">ĐỖ TUẤN</h1>
+                <p class="text-2xl md:text-3xl text-gray-400 font-light italic border-l-4 border-pink-400 pl-4">
+                    Producer | Thu âm | Sáng tác | Giáo viên Piano - Thanh nhạc
+                </p>
+                <div class="mt-8 space-x-4">
+                    <a href="#contact" class="bg-pink-400 hover:bg-pink-500 text-gray-900 font-bold py-3 px-6 rounded-lg transition duration-300 shadow-custom">
+                        <i class="fas fa-hand-point-right mr-2"></i> Liên Hệ Hợp Tác
+                    </a>
+                    <a href="#services" class="border border-pink-400 text-pink-300 hover:bg-pink-400 hover:text-gray-900 font-bold py-3 px-6 rounded-lg transition duration-300 shadow-custom">
+                        <i class="fas fa-cogs mr-2"></i> Xem Dịch Vụ
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. About Me Section -->
+    <section id="about" class="py-20 lg:py-32 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="section-title text-4xl fade-in">GIỚI THIỆU TÓM TẮT</h2>
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            
+            <div class="text-lg leading-relaxed fade-in" style="animation-delay: 0.1s;">
+                <p class="mb-4 text-gray-400">
+                    Tôi là Đỗ Tuấn, một nghệ sĩ và nhà sản xuất âm nhạc đa tài với hơn 5 năm kinh nghiệm hoạt động trong ngành. Hành trình của tôi bắt đầu từ cây đàn Piano, phát triển thành khả năng sáng tác chuyên nghiệp, và mở rộng sang lĩnh vực sản xuất âm thanh chất lượng cao.
+                </p>
+                <p class="mb-4 text-gray-400">
+                    Với vai trò Producer, tôi chuyên biến ý tưởng âm nhạc thô thành các bản thu hoàn chỉnh, mang lại sự độc đáo và chất lượng phòng thu cho từng dự án. Tôi cũng là **Giáo viên Piano và Thanh nhạc**, tận tâm truyền đạt kiến thức và niềm đam mê cho các thế hệ học viên.
+                </p>
+                <p class="font-semibold text-pink-300">
+                    "Âm nhạc không chỉ là công việc, mà là cách tôi kết nối với thế giới."
+                </p>
+            </div>
+            
+            <!-- Hình ảnh Piano/Studio -->
+            <div class="fade-in" style="animation-delay: 0.3s;">
+                <img src="https://scontent.fhan17-1.fna.fbcdn.net/v/t39.30808-6/477803248_1995825587593725_2933783994110580163_n.jpg?_nc_cat=108&cb2=99be929b-a592a72f&ccb=1-7&_nc_sid=cc71e4&_nc_eui2=AeE7tLcj-aU6caomiQ6zPB2UW6ACUWXPoedboAJRZc-h59_bU0IY7qUTjXz7S8oRZaJzwkG6p_B5nSFcdU1_vRST&_nc_ohc=97Wh3zZFFv4Q7kNvwESUW3C&_nc_oc=Admr-LRR-jm3eKqKwUcYKKz2ArczlwZy5MozskbSbebeghfHv-fvS5iU6orV4CweH_fD8-_cBOcKXluMTAYvJoAe&_nc_zt=23&_nc_ht=scontent.fhan17-1.fna&_nc_gid=FCENMVY1vCrFu5IqvlaS5w&oh=00_AfjpNGSsnk52z7yDOhSdAB_UXYT_vov8xBQoODqKo5yehw&oe=692C5C4F" onerror="this.onerror=null;this.src='https://placehold.co/600x400/1a1a1a/fca5a5?text=Studio+Setup';" alt="Ảnh Đỗ Tuấn với Piano/Studio" class="rounded-xl shadow-custom w-full h-auto object-cover">
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Services Section (Dịch vụ) -->
+    <section id="services" class="py-20 lg:py-32 bg-[#1a1a1a]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="section-title text-4xl text-center mx-auto fade-in">CÁC DỊCH VỤ CHUYÊN MÔN</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mt-12">
+                
+                <!-- Card 1: Producer & Thu âm -->
+                <div class="p-6 bg-[#0d0d0d] rounded-xl border border-gray-800 shadow-custom fade-in" style="animation-delay: 0.1s;">
+                    <i class="fas fa-sliders-h text-4xl text-pink-400 mb-4"></i>
+                    <h3 class="text-2xl font-semibold mb-3">Sản Xuất Âm Nhạc (Producer)</h3>
+                    <p class="text-gray-400">Biên tập, phối khí, Mixing/Mastering cho các ca khúc, dự án phim ảnh, và quảng cáo. Đảm bảo chất lượng âm thanh đạt chuẩn thương mại.</p>
+                </div>
+
+                <!-- Card 2: Sáng tác -->
+                <div class="p-6 bg-[#0d0d0d] rounded-xl border border-gray-800 shadow-custom fade-in" style="animation-delay: 0.2s;">
+                    <i class="fas fa-lightbulb text-4xl text-pink-400 mb-4"></i>
+                    <h3 class="text-2xl font-semibold mb-3">Sáng Tác & Viết Nhạc</h3>
+                    <p class="text-gray-400">Sáng tác ca khúc theo yêu cầu (pop, ballad, EDM), viết nhạc nền (Score) cho phim ngắn, TVC. Mang lại giai điệu độc quyền, cảm xúc.</p>
+                </div>
+
+                <!-- Card 3: Giáo viên Piano -->
+                <div class="p-6 bg-[#0d0d0d] rounded-xl border border-gray-800 shadow-custom fade-in" style="animation-delay: 0.3s;">
+                    <i class="fas fa-keyboard text-4xl text-pink-400 mb-4"></i>
+                    <h3 class="text-2xl font-semibold mb-3">Giáo Viên Piano Cá Nhân</h3>
+                    <p class="text-gray-400">Dạy Piano từ cơ bản đến nâng cao. Lộ trình học linh hoạt, tập trung vào kỹ thuật và khả năng biểu diễn thực tế, luyện thi các chứng chỉ quốc tế.</p>
+                </div>
+
+                <!-- Card 4: Giáo viên Thanh nhạc -->
+                <div class="p-6 bg-[#0d0d0d] rounded-xl border border-gray-800 shadow-custom fade-in" style="animation-delay: 0.4s;">
+                    <i class="fas fa-microphone-alt text-4xl text-pink-400 mb-4"></i>
+                    <h3 class="text-2xl font-semibold mb-3">Giáo Viên Thanh Nhạc</h3>
+                    <p class="text-gray-400">Luyện giọng, chỉnh âm, xử lý ca khúc chuyên sâu. Giúp học viên tìm được chất giọng riêng và tự tin trên sân khấu.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Portfolio Section (Hình ảnh dự án) -->
+    <section id="portfolio" class="py-20 lg:py-32 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="section-title text-4xl fade-in">HÌNH ẢNH HOẠT ĐỘNG</h2>
+        
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+            
+            <!-- Ảnh 1: Studio/Producer -->
+            <div class="col-span-2 md:col-span-2 rounded-xl overflow-hidden shadow-custom fade-in">
+                <img src="https://scontent.fhan17-1.fna.fbcdn.net/v/t39.30808-6/480180737_1995813757594908_354298401198425932_n.jpg?_nc_cat=101&cb2=99be929b-a592a72f&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeH7fABbzFvIy160GFJddwC9vWEwX4lcDna9YTBfiVwOdkelemOV19Sa_4oSOl0nz8aIjA5zM52-RW5va9ekb70q&_nc_ohc=2QKEzF9gRmcQ7kNvwGmC0KH&_nc_oc=AdkqJtAMWGwzIo1BCVapKLVKgNsdNK8NlPumXrwFs9fjL0McOc5FvUcvbZCN82yehgkXQj9ipsCH_mXKhsrqtR3C&_nc_zt=23&_nc_ht=scontent.fhan17-1.fna&_nc_gid=1xb0Weet4Yl4wxrtzuZQTw&oh=00_AfhulAtm9TdSrowvBm65Dnl3Vw9GyFAToejjUEaS1CxkIA&oe=692C49BB" onerror="this.onerror=null;this.src='https://placehold.co/800x600/1a1a1a/fca5a5?text=Studio+Session';" alt="Studio Session" class="w-full h-full object-cover transition duration-300 hover:scale-[1.05]">
+            </div>
+            
+            <!-- Ảnh 2: Phong cách lịch lãm -->
+            <div class="rounded-xl overflow-hidden shadow-custom fade-in" style="animation-delay: 0.1s;">
+                <img src="https://scontent.fhan17-1.fna.fbcdn.net/v/t39.30808-6/480199556_1995813810928236_1699091728660316903_n.jpg?_nc_cat=111&cb2=99be929b-a592a72f&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeEb1EXFKVsAB_yBVTyo8uas4PAmmopr4a3g8CaaimvhrT4yfPcQTazL8US8gM7mzR7mBCtaxYc-7kTMcf7cdN09&_nc_ohc=ZrYltBhOksIQ7kNvwFoPPvV&_nc_oc=Adm4FPlBIRi7zIbhgt9pgMB4ZioDmVwyKIhEHlZ3_c7-1QSqw5M44bQgKpzdcV39yjCkEfZIj67rs1LAuVg7HQeb&_nc_zt=23&_nc_ht=scontent.fhan17-1.fna&_nc_gid=BA6iXWcDcXel0fhFa_BpcA&oh=00_AfgDVex1_R7bH8wGeZ99ZrZhC6lObINlF98QoftyTxLIAQ&oe=692C595A" onerror="this.onerror=null;this.src='https://placehold.co/400x600/1a1a1a/fca5a5?text=Elegant+Style';" alt="Elegant Style" class="w-full h-full object-cover transition duration-300 hover:scale-[1.05]">
+            </div>
+
+            <!-- Ảnh 3: Ngoài trời/Sáng tác -->
+            <div class="rounded-xl overflow-hidden shadow-custom fade-in" style="animation-delay: 0.2s;">
+                <img src="https://scontent.fhan17-1.fna.fbcdn.net/v/t39.30808-6/480194775_1995814064261544_550500440731083984_n.jpg?_nc_cat=105&cb2=99be929b-a592a72f&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeEP-2pdbrbA9Y9S2ParV_ozuxW7gehu4eS7FbuB6G7h5KG4C5EnzPVAZ8P4fmiG2oLN4gcyiiIrLkcpTm6o85IN&_nc_ohc=-uwpfZFWmXQQ7kNvwGqayfm&_nc_oc=AdkwzQcHdFJqB3E2krZj-8YYmJySh5146HacDkXvcfBBafJAtR-uAEoeEh7iILxRCvaa6iE9sNX4fKyCZovr-jfv&_nc_zt=23&_nc_ht=scontent.fhan17-1.fna&_nc_gid=eA4JDhqB2JN25PHwsXsmpg&oh=00_AfglxTOaTRLUYQA1jdvB4-FuArMkwoYV_DBfOor4MJTozw&oe=692C5BCA" onerror="this.onerror=null;this.src='https://placehold.co/400x600/1a1a1a/fca5a5?text=Outdoor+Creative';" alt="Outdoor Creative" class="w-full h-full object-cover transition duration-300 hover:scale-[1.05]">
+            </div>
+            
+        </div>
+        
+        <!-- Placeholder cho Link nghe nhạc/Dự án cụ thể -->
+        <div class="mt-12 text-center fade-in" style="animation-delay: 0.3s;">
+            <p class="text-gray-400 mb-4">Nghe các sản phẩm mới nhất của tôi trên:</p>
+            <div class="space-x-6 text-3xl">
+                <a href="#" class="text-red-600 hover:text-red-400 transition" aria-label="Youtube"><i class="fab fa-youtube"></i></a>
+                <a href="#" class="text-green-500 hover:text-green-400 transition" aria-label="Spotify"><i class="fab fa-spotify"></i></a>
+                <a href="#" class="text-pink-600 hover:text-pink-400 transition" aria-label="SoundCloud"><i class="fab fa-soundcloud"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Contact Section -->
+    <section id="contact" class="py-20 lg:py-32 bg-[#1a1a1a]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="section-title text-4xl text-center mx-auto fade-in">LIÊN HỆ VÀ HỢP TÁC</h2>
+            
+            <div class="grid md:grid-cols-2 gap-12 mt-12">
+                
+                <!-- Thông tin liên hệ -->
+                <div class="space-y-6 fade-in" style="animation-delay: 0.1s;">
+                    <h3 class="text-2xl font-semibold text-pink-300">Thông tin cá nhân</h3>
+                    <p class="text-gray-400 flex items-center"><i class="fas fa-user-circle mr-3 text-pink-400"></i> **Đỗ Tuấn**</p>
+                    <p class="text-gray-400 flex items-center"><i class="fas fa-envelope mr-3 text-pink-400"></i> Email: dotuan.music@[yourdomain.com]</p>
+                    <p class="text-gray-400 flex items-center"><i class="fas fa-phone-alt mr-3 text-pink-400"></i> Điện thoại: [09xxxxxxxx]</p>
+                    <p class="text-gray-400 flex items-center"><i class="fas fa-map-marker-alt mr-3 text-pink-400"></i> Địa chỉ: TP. Hà Nội, Việt Nam</p>
+                    
+                    <div class="pt-4 space-x-4 text-2xl">
+                        <a href="#" class="text-gray-400 hover:text-blue-500 transition" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-pink-500 transition" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-blue-400 transition" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+
+                <!-- Form liên hệ (Placeholder) -->
+                <div class="fade-in" style="animation-delay: 0.3s;">
+                    <h3 class="text-2xl font-semibold text-pink-300 mb-4">Gửi tin nhắn trực tiếp</h3>
+                    <form onsubmit="return handleFormSubmit(event)" class="space-y-4">
+                        <input type="text" placeholder="Họ và Tên" class="w-full p-3 rounded-lg bg-[#0d0d0d] border border-gray-700 focus:ring-pink-400 focus:border-pink-400" required>
+                        <input type="email" placeholder="Email của bạn" class="w-full p-3 rounded-lg bg-[#0d0d0d] border border-gray-700 focus:ring-pink-400 focus:border-pink-400" required>
+                        <textarea rows="4" placeholder="Nội dung hợp tác / Tin nhắn" class="w-full p-3 rounded-lg bg-[#0d0d0d] border border-gray-700 focus:ring-pink-400 focus:border-pink-400" required></textarea>
+                        <button type="submit" class="w-full bg-pink-400 hover:bg-pink-500 text-gray-900 font-bold py-3 rounded-lg transition duration-300">
+                            Gửi Tin Nhắn
+                        </button>
+                    </form>
+                    <div id="message-status" class="mt-4 text-center text-sm text-pink-400 hidden">
+                        <!-- Message status will appear here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black py-8 text-center border-t border-gray-800">
+        <p class="text-gray-500 text-sm">&copy; 2025 Đỗ Tuấn. All rights reserved. | Thiết kế bởi [Your Name]</p>
+    </footer>
+
+    <script>
+        // Logic cho Mobile Menu
+        function toggleMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+        
+        // Logic cho Form Submit (Chỉ là Placeholder do không có Backend)
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            const statusDiv = document.getElementById('message-status');
+            statusDiv.classList.remove('hidden');
+            statusDiv.innerHTML = '<i class="fas fa-check-circle mr-2"></i> Cảm ơn bạn đã liên hệ! Đỗ Tuấn sẽ phản hồi sớm nhất có thể.';
+            // Đặt lại form sau 3 giây
+            setTimeout(() => {
+                event.target.reset();
+                statusDiv.classList.add('hidden');
+            }, 3000);
+            return false; 
+        }
+
+        // Logic cho hiệu ứng Fade In on Scroll
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('appear');
+                    observer.unobserve(entry.target); // Ngừng theo dõi sau khi đã xuất hiện
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
